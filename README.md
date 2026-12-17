@@ -1,5 +1,7 @@
 # Dashboard Agriculture BI – Analyse de la production agricole en Tunisie
 
+**Application en ligne :** https://dashboard-agriculture.streamlit.app/
+
 ## 1. Présentation du projet
 
 Ce projet consiste à développer une application décisionnelle permettant d'analyser la production agricole en Tunisie à travers trois cultures principales :
@@ -194,4 +196,23 @@ http://localhost:8501
 
 ## 9. Déploiement
 
-L'application
+L'application est déployée sur Streamlit Community Cloud.
+Application en ligne : https://dashboard-agriculture.streamlit.app/
+
+Dépôt GitHub : https://github.com/mariem-marhag/dashboard-agriculture
+
+10. Limites du projet
+
+Les données historiques disponibles couvrent la période 2013–2023.
+
+Les facteurs climatiques, les prix et les coûts de production ne sont pas intégrés.
+
+Les projections dépendent des hypothèses d'évolution des superficies.
+
+La précision du Machine Learning reste limitée par la courte période historique disponible.
+
+11. Réalisation
+
+Projet académique réalisé dans le cadre de la formation Business Intelligence à l'École Supérieure d'Économie Numérique (ESEN), Université de la Manouba.
+
+Dashboard Agriculture BI – Analyse et simulation de la production agricole tunisienne.
